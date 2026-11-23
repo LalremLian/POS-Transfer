@@ -525,7 +525,7 @@ class TransferManager {
     }
   }
 
-  // Cancel hook registration
+  // Cancel hook registration (When the user pauses or cancels, the manager calls that function.)
   void registerCancelCallback(String id, void Function() cancel) =>
       _cancelCallbacks[id] = cancel;
 

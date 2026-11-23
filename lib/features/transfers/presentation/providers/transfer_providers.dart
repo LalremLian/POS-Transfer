@@ -14,7 +14,7 @@ final transferRepositoryProvider = Provider<TransferRepository>((ref) {
   return TransferRepositoryImpl(ref.watch(localDatabaseServiceProvider));
 });
 
-// Manager
+// Manager (Upload & Download)
 final transferManagerProvider = Provider<TransferManager>((ref) {
   final manager = TransferManager(
     repository: ref.watch(transferRepositoryProvider),
